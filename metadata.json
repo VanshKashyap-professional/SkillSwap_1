@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "Peer-to-peer student skill exchange and time-credit platform built by Vansh Kashyap (2601030139, PW IOI NOIDA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,94 @@
+:root {
+  /* Color Palette — Monochrome White & Zinc/Slate with Restrained Indigo Accent */
+  --ss-bg-canvas: #fafafa;
+  --ss-bg-surface: #ffffff;
+  --ss-bg-subtle: #f4f4f5;
+  --ss-bg-hover: #f4f4f5;
+  --ss-bg-active: #ebebef;
+
+  --ss-text-primary: #09090b;
+  --ss-text-secondary: #52525b;
+  --ss-text-muted: #71717a;
+  --ss-text-inverted: #ffffff;
+
+  --ss-border-hairline: rgba(228, 228, 231, 0.75);
+  --ss-border-subtle: #e4e4e7;
+  --ss-border-default: #d4d4d8;
+  --ss-border-strong: #a1a1aa;
+
+  --ss-accent-primary: #18181b;
+  --ss-accent-primary-hover: #27272a;
+  --ss-accent-brand: #4f46e5;
+  --ss-accent-brand-hover: #4338ca;
+  --ss-accent-brand-subtle: #eef2ff;
+  --ss-accent-brand-border: #c7d2fe;
+
+  --ss-status-success-fg: #15803d;
+  --ss-status-success-bg: #f0fdf4;
+  --ss-status-success-border: #bbf7d0;
+  --ss-status-warning-fg: #b45309;
+  --ss-status-warning-bg: #fffbeb;
+  --ss-status-warning-border: #fde68a;
+  --ss-status-danger-fg: #b91c1c;
+  --ss-status-danger-bg: #fef2f2;
+  --ss-status-danger-border: #fecaca;
+  --ss-status-info-fg: #1d4ed8;
+  --ss-status-info-bg: #eff6ff;
+  --ss-status-info-border: #bfdbfe;
+
+  /* Typography */
+  --ss-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ss-font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --ss-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --ss-text-2xs: 0.6875rem; /* 11px */
+  --ss-text-xs: 0.75rem;    /* 12px */
+  --ss-text-sm: 0.875rem;   /* 14px */
+  --ss-text-base: 0.9375rem;/* 15px */
+  --ss-text-lg: 1.0625rem;  /* 17px */
+  --ss-text-xl: 1.375rem;   /* 22px */
+  --ss-text-2xl: 1.5rem;    /* 24px */
+
+  /* Spacing Scale */
+  --ss-space-1: 0.25rem;
+  --ss-space-2: 0.5rem;
+  --ss-space-3: 0.75rem;
+  --ss-space-4: 1rem;
+  --ss-space-5: 1.25rem;
+  --ss-space-6: 1.5rem;
+  --ss-space-8: 2rem;
+  --ss-space-10: 2.5rem;
+  --ss-space-12: 3rem;
+
+  /* Control Heights */
+  --ss-control-sm: 2rem;    /* 32px */
+  --ss-control-md: 2.25rem; /* 36px */
+  --ss-control-lg: 2.5rem;  /* 40px */
+
+  /* Radii — Linear/Vercel restraint */
+  --ss-radius-xs: 4px;
+  --ss-radius-sm: 6px;
+  --ss-radius-md: 8px;
+  --ss-radius-lg: 10px;
+  --ss-radius-full: 9999px;
+
+  /* Shadows — Minimal, crisp, single-elevation */
+  --ss-shadow-xs: 0 1px 2px 0 rgba(9, 9, 11, 0.04);
+  --ss-shadow-sm: 0 1px 3px 0 rgba(9, 9, 11, 0.05), 0 1px 2px -1px rgba(9, 9, 11, 0.03);
+  --ss-shadow-md: 0 4px 12px -2px rgba(9, 9, 11, 0.07), 0 2px 4px -2px rgba(9, 9, 11, 0.03);
+  --ss-shadow-overlay: 0 16px 36px -8px rgba(9, 9, 11, 0.12), 0 4px 12px -4px rgba(9, 9, 11, 0.05);
+
+  /* Transitions — 150–220ms purposeful curves */
+  --ss-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ss-duration-fast: 150ms;
+  --ss-duration-normal: 190ms;
+  --ss-duration-slow: 220ms;
+
+  /* Focus Ring */
+  --ss-focus-ring: 0 0 0 2px #ffffff, 0 0 0 4px #4f46e5;
+
+  /* Layout Dimensions */
+  --ss-sidebar-width: 248px;
+  --ss-topbar-height: 56px;
+}
